@@ -9,7 +9,7 @@ not include Mix or Hex.
 ```yaml
 plugins:
   - uses: "@semrel/publisher-hex"
-    phase: publish
+    phase: release
     args:
       dir: .
 ```
