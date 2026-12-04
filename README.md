@@ -3,8 +3,8 @@
 
 Publishes an Elixir Mix project with `mix hex.publish package --yes`. Install
 Elixir, Mix and Hex and configure Hex authentication, for example through
-`HEX_API_KEY`, before running the native plugin. The template container does
-not include Mix or Hex.
+`HEX_API_KEY`, before running the native plugin. No container image is
+published.
 
 ```yaml
 plugins:
