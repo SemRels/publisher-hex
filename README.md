@@ -24,6 +24,14 @@ version. Project evaluation executes project code, as does Mix publishing.
 does not execute Mix, evaluate the project version, or publish. This publisher
 supports Mix projects, not standalone rebar3 projects.
 
+## Installation
+
+```sh
+semrel plugin install @semrel/publisher-hex
+```
+
+This installs the binary from the registry and records its checksums in `.semrel.lock`. See the [plugin documentation](https://www.semrel.io/plugins/publishers/publisher-hex/) for configuration, prerequisites, and dry-run behavior.
+
 ## Development
 
 ```sh
