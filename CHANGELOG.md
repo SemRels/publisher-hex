@@ -1,0 +1,12 @@
+## v0.1.2 (2026-12-23)
+
+### Bug Fixes
+
+* **task:** send the bare repository name in the registry webhook
+
+### Other Changes
+
+* **mise:** update dependency cosign to v3.1.7 (#10)
+* **mise:** update dependency github:semrels/semrel to v0.32.0 (#13)
+* **mise:** update dependency go to v1.27.5
+
